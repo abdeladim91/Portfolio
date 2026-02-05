@@ -11,15 +11,14 @@ import {
   FaJava,
   FaPython,
   FaGithub,
+  FaWindows,
 } from "react-icons/fa";
 import {
-  SiAzuredevops,
   SiKubernetes,
   SiNextdotjs,
   SiDjango,
   SiLaravel,
   SiSymfony,
-  SiMicrosoftazure,
   SiMongodb,
   SiMysql,
   SiPostgresql,
@@ -31,7 +30,6 @@ import {
   SiCplusplus,
   SiLinux,
   SiUbuntu,
-  SiWindows,
   SiSpring,
   SiGooglecloud,
   SiGitlab,
@@ -70,10 +68,7 @@ const SkillsSection: React.FC = () => {
               <FaAws className="text-4xl sm:text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
               <span className="text-xs sm:text-sm text-gray-300 mt-1">AWS</span>
             </div>
-            <div className="flex flex-col items-center group">
-              <SiMicrosoftazure className="text-4xl sm:text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
-              <span className="text-xs sm:text-sm text-gray-300 mt-1">Azure</span>
-            </div>
+            
             <div className="flex flex-col items-center group">
               <SiGooglecloud className="text-4xl sm:text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
               <span className="text-xs sm:text-sm text-gray-300 mt-1">GCP</span>
@@ -112,10 +107,7 @@ const SkillsSection: React.FC = () => {
               <FaGithub className="text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
               <span className="text-xs sm:text-sm text-gray-300 mt-1">GitHub Actions</span>
             </div>
-            <div className="flex flex-col items-center group">
-              <SiAzuredevops className="text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
-              <span className="text-xs sm:text-sm text-gray-300 mt-1">Azure DevOps</span>
-            </div>
+            
           </div>
         </div>
 
@@ -261,7 +253,7 @@ const SkillsSection: React.FC = () => {
               <span className="text-xs sm:text-sm text-gray-300 mt-1">Ubuntu</span>
             </div>
             <div className="flex flex-col items-center group">
-              <SiWindows className="text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
+              <FaWindows className="text-4xl sm:text-5xl md:text-6xl text-cyan-500 group-hover:scale-110 transition-transform" />
               <span className="text-xs sm:text-sm text-gray-300 mt-1">Windows</span>
             </div>
           </div>

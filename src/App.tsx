@@ -32,7 +32,7 @@ const App: React.FC = () => {
         <FloatingBackground key={index} position={position} index={index} />
       ))}
 
-      <Router>
+      <Router basename="/my-portfolio">
         <Navbar />
         <Routes>
           <Route path="/" element={<Navigate to="/Portfolio" replace />} />
