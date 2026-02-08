@@ -38,7 +38,7 @@ const ProjectSection: React.FC = () => {
         >
           {/* SSMC Landing Page */}
           <a 
-            href="https://github.com/abdeladim91/ssmc-landing" 
+            href="https://abdeladim91.github.io/ssmc-landing" 
             target="_blank" 
             rel="noopener noreferrer"
             className="relative bg-gray-800 border-2 border-cyan-600/30 p-5 md:p-6 rounded-xl shadow-lg transition-all duration-300 hover:shadow-cyan-500/20 hover:border-cyan-500 flex flex-col cursor-pointer block text-left xl:col-span-6"
@@ -86,7 +86,7 @@ const ProjectSection: React.FC = () => {
 
           {/* Perfection Shop */}
           <a 
-            href="https://github.com/abdeladim91/PerfectionShop" 
+            href="https://abdeladim91.github.io/PerfectionShop" 
             target="_blank" 
             rel="noopener noreferrer"
             className="relative bg-gray-800 border-2 border-cyan-600/30 p-5 md:p-6 rounded-xl shadow-lg transition-all duration-300 hover:shadow-cyan-500/20 hover:border-cyan-500 flex flex-col cursor-pointer block text-left xl:col-span-6"
